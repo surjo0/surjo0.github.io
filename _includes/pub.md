@@ -12,7 +12,20 @@ Aryan Das, **Surjo Dey**, Koushik Biswas, Swalpa Kumar Roy, Moloud Abdar, Arnab 
 
 
 - Proposed **SALD (Self-Referenced Advantage Learning for Diffusion Models)**, a training framework that improves image generation by comparing predictions at different noise levels using a shared model, without requiring an external teacher network.
-- Code: https://github.com/arya-domain/SALD
+- Code: [https://github.com/arya-domain/SALD](https://github.com/arya-domain/SALD)
+- Datasets: [https://huggingface.co/datasets/surjo0/Dataset_SALD](https://huggingface.co/datasets/surjo0/Dataset_SALD)
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/PairwiseBT.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Learning from Relative Difficulty: Reducing the Sample–Noise Confound in Diffusion Models](https://arxiv.org/pdf/2612.11542v1) \\
+Aryan Das, **Surjo Dey**, Koushik Biswas, Shubham Kumar Nigam, Arnab Bhattacharya, Vinay Kumar Verma
+
+
+- Developed Relative Pairwise Bradley-Terry (RPBT), a novel training objective for diffusion and flow-matching models that captures relative sample difficulty under matched noise conditions, improving generative quality and training efficiency.
+- Code: Will Release Soon....
 </div>
 </div>
 
